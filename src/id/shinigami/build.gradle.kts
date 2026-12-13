@@ -6,7 +6,7 @@ plugins {
 
 keiyoushi {
     name = "Shinigami"
-    versionCode = 2088
+    versionCode = 2089
     contentWarning = ContentWarning.SAFE
     libVersion = "1.4"
 

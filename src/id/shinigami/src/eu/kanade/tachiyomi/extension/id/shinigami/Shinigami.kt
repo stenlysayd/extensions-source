@@ -50,7 +50,7 @@ abstract class Shinigami : KeiSource() {
 
     override suspend fun getLatestUpdates(page: Int): MangasPage = fetchMangaList(
         mangaListUrl(page, limit = 20).apply {
-            addQueryParameter("is_update", "true")
+            // is_update=true prepends pinned promotions ahead of the chronological results.
             addQueryParameter("sort", "latest")
             addQueryParameter("sort_order", "desc")
         },
